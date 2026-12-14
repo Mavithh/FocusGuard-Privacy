@@ -7,7 +7,7 @@ title: FocusGuard Privacy Policy
 
 # FocusGuard Privacy Policy
 
-**Effective date:** [12/14/2026]
+**Effective date:** [December 14, 2026]
 
 **Developer:** Ma Vith
 
